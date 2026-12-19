@@ -1,0 +1,7 @@
+chave_teste.key
+amostras/cifrados/
+recuperados/
+logs/
+AVISO_SIMULADO.txt
+__pycache__/
+*.pyc
